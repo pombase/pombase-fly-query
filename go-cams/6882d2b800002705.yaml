@@ -592,7 +592,7 @@ activities:
       date: '2025-08-08'
       provided_by:
       - http://flybase.org
-    term: CHEBI:36080
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0016791
@@ -670,10 +670,10 @@ molecules:
   term: CHEBI:231637
 - id: gomodel:6882d2b800002705/6882d2b800002750
   term: CHEBI:128769
-- id: gomodel:6882d2b800002705/6882d2b800002749
-  term: CHEBI:136960
 - id: gomodel:6882d2b800002705/6882d2b800002755
   term: CHEBI:231623
+- id: gomodel:6882d2b800002705/6882d2b800002749
+  term: CHEBI:136960
 - id: gomodel:6882d2b800002705/6882d2b800002754
   term: CHEBI:67132
 - id: gomodel:6882d2b800002705/6882d2b800002768
@@ -707,7 +707,7 @@ objects:
 - id: GO:0016791
   label: phosphatase activity
   type: gocam:Object
-- id: CHEBI:36080
+- id: PR:000000001
   label: protein
   type: gocam:Object
 - id: GO:0005783

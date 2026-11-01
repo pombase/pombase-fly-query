@@ -397,7 +397,7 @@ activities:
       date: '2026-07-30'
       provided_by:
       - http://flybase.org
-    term: CHEBI:36080
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0019171
@@ -691,10 +691,10 @@ activities:
 molecules:
 - id: gomodel:6a4c244800008823/6a4c244800008842
   term: CHEBI:57384
-- id: gomodel:6a4c244800008823/6a4c244800008844
-  term: FB:FBgn0011361
 - id: gomodel:6a4c244800008823/6a4c244800008859
   term: CHEBI:78776
+- id: gomodel:6a4c244800008823/6a4c244800008844
+  term: FB:FBgn0011361
 - id: gomodel:6a4c244800008823/6a4c244800008860
   term: CHEBI:78449
 - id: gomodel:6a4c244800008823/6a4c244800008840
@@ -774,7 +774,7 @@ objects:
 - id: GO:0019171
   label: (3R)-hydroxyacyl-[acyl-carrier-protein] dehydratase activity
   type: gocam:Object
-- id: CHEBI:36080
+- id: PR:000000001
   label: protein
   type: gocam:Object
 - id: ECO:0000305

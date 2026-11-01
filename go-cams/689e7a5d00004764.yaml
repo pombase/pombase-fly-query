@@ -14,7 +14,7 @@ activities:
       date: '2025-08-26'
       provided_by:
       - http://flybase.org
-    term: CHEBI:36080
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0042945
@@ -224,10 +224,10 @@ activities:
     predicate: RO:0002233
     molecule: gomodel:689e7a5d00004764/689e7a5d00004796
 molecules:
-- id: gomodel:689e7a5d00004764/689e7a5d00004796
-  term: CHEBI:33384
 - id: gomodel:689e7a5d00004764/689e7a5d00004797
   term: CHEBI:35247
+- id: gomodel:689e7a5d00004764/689e7a5d00004796
+  term: CHEBI:33384
 - id: gomodel:689e7a5d00004764/689e7a5d00005098
   term: CHEBI:35247
 objects:
@@ -270,7 +270,7 @@ objects:
 - id: GO:0042945
   label: D-serine transmembrane transporter activity
   type: gocam:Object
-- id: CHEBI:36080
+- id: PR:000000001
   label: protein
   type: gocam:Object
 - id: GO:0042942

@@ -1165,10 +1165,10 @@ activities:
     predicate: RO:0002234
     molecule: gomodel:65a1f4f800000617/65a1f4f800000766
 molecules:
-- id: gomodel:65a1f4f800000617/65a1f4f800000781
-  term: CHEBI:58272
 - id: gomodel:65a1f4f800000617/65a1f4f800000766
   term: CHEBI:57604
+- id: gomodel:65a1f4f800000617/65a1f4f800000781
+  term: CHEBI:58272
 - id: gomodel:65a1f4f800000617/65c57c3400001221
   term: CHEBI:17925
 - id: gomodel:65a1f4f800000617/65a1f4f800000808

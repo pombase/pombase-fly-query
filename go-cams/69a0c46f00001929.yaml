@@ -2,7 +2,7 @@ id: gomodel:69a0c46f00001929
 title: Dopamine biosynthesis (Dmel)
 taxon: NCBITaxon:7227
 status: production
-date_modified: '2026-03-05'
+date_modified: '2026-10-05'
 activities:
 - id: gomodel:69a0c46f00001929/69a0c46f00001936
   enabled_by:
@@ -28,11 +28,21 @@ activities:
     term: GO:0036468
   occurs_in:
     type: CellularAnatomicalEntityAssociation
-    evidence: []
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:O88533
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-3358-4423
+        date: '2026-10-05'
+        provided_by:
+        - http://flybase.org
     provenances:
     - contributor:
       - https://orcid.org/0000-0002-3358-4423
-      date: '2026-03-05'
+      date: '2026-10-05'
       provided_by:
       - http://flybase.org
     term: GO:0005829
@@ -56,16 +66,6 @@ activities:
     term: GO:0042416
   molecular_associations:
   - type: MoleculeAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0002-3358-4423
-      date: '2026-03-05'
-      provided_by:
-      - http://flybase.org
-    predicate: RO:0002233
-    molecule: gomodel:69a0c46f00001929/69a0c46f00001942
-  - type: MoleculeAssociation
     evidence:
     - term: ECO:0000314
       reference: PMID:29037755
@@ -83,6 +83,24 @@ activities:
       - http://flybase.org
     predicate: RO:0002234
     molecule: gomodel:69a0c46f00001929/69a0c46f00001944
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:29037755
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-3358-4423
+        date: '2026-10-05'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-3358-4423
+      date: '2026-10-05'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0002233
+    molecule: gomodel:69a0c46f00001929/69a0c46f00001942
 - id: gomodel:69a0c46f00001929/69a0c46f00001930
   enabled_by:
     type: EnabledByGeneProductAssociation
@@ -107,11 +125,21 @@ activities:
     term: GO:0004511
   occurs_in:
     type: CellularAnatomicalEntityAssociation
-    evidence: []
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:P04177
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-3358-4423
+        date: '2026-10-05'
+        provided_by:
+        - http://flybase.org
     provenances:
     - contributor:
       - https://orcid.org/0000-0002-3358-4423
-      date: '2026-03-05'
+      date: '2026-10-05'
       provided_by:
       - http://flybase.org
     term: GO:0005829
@@ -135,11 +163,19 @@ activities:
     term: GO:0042416
   molecular_associations:
   - type: MoleculeAssociation
-    evidence: []
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:10358021
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-3358-4423
+        date: '2026-10-05'
+        provided_by:
+        - http://flybase.org
     provenances:
     - contributor:
       - https://orcid.org/0000-0002-3358-4423
-      date: '2026-03-05'
+      date: '2026-10-05'
       provided_by:
       - http://flybase.org
     predicate: RO:0002234
@@ -163,13 +199,19 @@ activities:
     predicate: RO:0002233
     molecule: gomodel:69a0c46f00001929/69a0c46f00001943
 molecules:
-- id: gomodel:69a0c46f00001929/69a0c46f00001942
-  term: CHEBI:57504
 - id: gomodel:69a0c46f00001929/69a0c46f00001944
   term: CHEBI:59905
+- id: gomodel:69a0c46f00001929/69a0c46f00001942
+  term: CHEBI:57504
 - id: gomodel:69a0c46f00001929/69a0c46f00001943
   term: CHEBI:58315
 objects:
+- id: ECO:0000250
+  label: sequence similarity evidence used in manual assertion
+  type: gocam:Object
+- id: ECO:0000314
+  label: direct assay evidence used in manual assertion
+  type: gocam:Object
 - id: GO:0004511
   label: tyrosine 3-monooxygenase activity
   type: gocam:Object
@@ -181,9 +223,6 @@ objects:
   type: gocam:Object
 - id: GO:0005829
   label: cytosol
-  type: gocam:Object
-- id: ECO:0000314
-  label: direct assay evidence used in manual assertion
   type: gocam:Object
 - id: ECO:0000315
   label: mutant phenotype evidence used in manual assertion
@@ -206,6 +245,6 @@ objects:
 provenances:
 - contributor:
   - https://orcid.org/0000-0002-3358-4423
-  date: '2026-03-05'
+  date: '2026-10-05'
   provided_by:
   - http://flybase.org

@@ -330,7 +330,7 @@ activities:
       date: '2026-06-03'
       provided_by:
       - http://flybase.org
-    term: CHEBI:36080
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0015179
@@ -405,7 +405,7 @@ activities:
       date: '2026-06-03'
       provided_by:
       - http://flybase.org
-    term: CHEBI:36080
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0047105
@@ -615,7 +615,7 @@ activities:
       date: '2026-06-03'
       provided_by:
       - http://flybase.org
-    term: CHEBI:36080
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:7770026
@@ -797,7 +797,7 @@ objects:
 - id: GO:7770026
   label: N(6),N(6),N(6)-trimethyl-L-lysine transmembrane transporter activity
   type: gocam:Object
-- id: CHEBI:36080
+- id: PR:000000001
   label: protein
   type: gocam:Object
 - id: GO:0003333

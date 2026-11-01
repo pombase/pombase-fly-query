@@ -109,7 +109,7 @@ activities:
       date: '2026-06-26'
       provided_by:
       - http://flybase.org
-    term: CHEBI:36080
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0008670
@@ -811,7 +811,7 @@ objects:
 - id: GO:0008670
   label: 2,4-dienoyl-CoA reductase (NADPH) activity
   type: gocam:Object
-- id: CHEBI:36080
+- id: PR:000000001
   label: protein
   type: gocam:Object
 - id: ECO:0000305

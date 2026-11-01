@@ -1608,7 +1608,7 @@ objects:
   label: PGAP5 Dmel
   type: gocam:Object
 - id: GO:0120574
-  label: GPI anchor remodelling
+  label: GPI anchor remodeling
   type: gocam:Object
 - id: GO:0070971
   label: endoplasmic reticulum exit site

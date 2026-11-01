@@ -2,7 +2,7 @@ id: gomodel:69729a3800002581
 title: beta barrel protein insertion into mitochondrial outer membrane (D.mel)
 taxon: NCBITaxon:7227
 status: production
-date_modified: '2026-07-09'
+date_modified: '2026-09-21'
 comments:
 - The mitochondrial SAM pathway. The substrates of the SAM complex are outer membrane
   beta barrel proteins. These are the porins/VDACs, Tomm40 , Tomm22 (mge) and SAM50.
@@ -201,16 +201,16 @@ activities:
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-3212-6364
-        date: '2026-04-09'
+        date: '2026-09-21'
         provided_by:
         - http://flybase.org
     provenances:
     - contributor:
       - https://orcid.org/0000-0003-3212-6364
-      date: '2026-01-28'
+      date: '2026-09-21'
       provided_by:
       - http://flybase.org
-    predicate: RO:0012009
+    predicate: RO:0002304
     downstream_activity: gomodel:69729a3800002581/69729a3800002731
 - id: gomodel:69729a3800002581/69b3372b00002016
   enabled_by:
@@ -1040,16 +1040,16 @@ activities:
       provenances:
       - contributor:
         - https://orcid.org/0000-0003-3212-6364
-        date: '2026-04-09'
+        date: '2026-09-21'
         provided_by:
         - http://flybase.org
     provenances:
     - contributor:
       - https://orcid.org/0000-0003-3212-6364
-      date: '2026-01-28'
+      date: '2026-09-21'
       provided_by:
       - http://flybase.org
-    predicate: RO:0012009
+    predicate: RO:0002304
     downstream_activity: gomodel:69729a3800002581/69729a3800002731
 - id: gomodel:69729a3800002581/69729a3800002731
   enabled_by:
@@ -1397,6 +1397,6 @@ objects:
 provenances:
 - contributor:
   - https://orcid.org/0000-0003-3212-6364
-  date: '2026-07-09'
+  date: '2026-09-21'
   provided_by:
   - http://flybase.org

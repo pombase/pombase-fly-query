@@ -128,7 +128,7 @@ activities:
     term: FB:FBgn0024289
   molecular_function:
     type: MolecularFunctionAssociation
-    term: GO:0047833
+    term: GO:0003939
   occurs_in:
     type: CellularAnatomicalEntityAssociation
     evidence:
@@ -414,9 +414,6 @@ objects:
 - id: GO:0003939
   label: L-iditol 2-dehydrogenase (NAD+) activity
   type: gocam:Object
-- id: GO:0047833
-  label: D-sorbitol dehydrogenase (acceptor) activity
-  type: gocam:Object
 - id: CHEBI:48095
   label: keto-D-fructose
   type: gocam:Object
@@ -425,6 +422,9 @@ objects:
   type: gocam:Object
 - id: CHEBI:4167
   label: D-glucopyranose
+  type: gocam:Object
+- id: GO:0047833
+  label: D-sorbitol dehydrogenase (acceptor) activity
   type: gocam:Object
 - id: FB:FBgn0022359
   label: Sord2 Dmel

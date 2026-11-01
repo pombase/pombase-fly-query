@@ -18,7 +18,7 @@ activities:
       date: '2026-04-27'
       provided_by:
       - http://flybase.org
-    term: CHEBI:33695
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0022857
@@ -596,7 +596,7 @@ activities:
       date: '2026-04-27'
       provided_by:
       - http://flybase.org
-    term: CHEBI:33695
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0022857
@@ -780,8 +780,8 @@ objects:
 - id: GO:0022857
   label: transmembrane transporter activity
   type: gocam:Object
-- id: CHEBI:33695
-  label: information biomacromolecule
+- id: PR:000000001
+  label: protein
   type: gocam:Object
 - id: GO:0140206
   label: dipeptide import across plasma membrane

@@ -269,8 +269,8 @@ activities:
       reference: PMID:23438437
       provenances:
       - contributor:
-        - https://orcid.org/0000-0003-2759-266X
         - https://orcid.org/0000-0002-3358-4423
+        - https://orcid.org/0000-0003-2759-266X
         date: '2025-03-18'
         provided_by:
         - http://flybase.org
@@ -859,8 +859,8 @@ activities:
       reference: PMID:1651203
       provenances:
       - contributor:
-        - https://orcid.org/0000-0002-3358-4423
         - https://orcid.org/0000-0003-2759-266X
+        - https://orcid.org/0000-0002-3358-4423
         date: '2025-03-18'
         provided_by:
         - http://flybase.org
@@ -1080,8 +1080,8 @@ activities:
       - UniProtKB:P08417
       provenances:
       - contributor:
-        - https://orcid.org/0000-0002-3358-4423
         - https://orcid.org/0000-0003-2759-266X
+        - https://orcid.org/0000-0002-3358-4423
         date: '2025-03-18'
         provided_by:
         - http://flybase.org

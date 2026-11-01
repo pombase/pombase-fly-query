@@ -24,7 +24,7 @@ activities:
       date: '2026-09-17'
       provided_by:
       - http://flybase.org
-    term: CHEBI:36080
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:1905131
@@ -1232,7 +1232,7 @@ objects:
 - id: GO:0005737
   label: cytoplasm
   type: gocam:Object
-- id: CHEBI:36080
+- id: PR:000000001
   label: protein
   type: gocam:Object
 - id: GO:0061531

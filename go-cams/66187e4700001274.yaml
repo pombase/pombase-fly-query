@@ -5,102 +5,6 @@ taxon: NCBITaxon:9606
 status: production
 date_modified: '2024-04-23'
 activities:
-- id: gomodel:66187e4700001274/66187e4700001297
-  enabled_by:
-    type: EnabledByGeneProductAssociation
-    evidence:
-    - term: ECO:0000304
-      reference: PMID:36354136
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2024-04-22'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2024-04-22'
-      provided_by:
-      - http://flybase.org
-    term: UniProtKB:O75534
-  molecular_function:
-    type: MolecularFunctionAssociation
-    term: GO:0003729
-  part_of:
-    type: BiologicalProcessAssociation
-    evidence:
-    - term: ECO:0000315
-      reference: PMID:36354136
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2024-04-22'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2024-04-22'
-      provided_by:
-      - http://flybase.org
-    term: GO:0045727
-  molecular_associations:
-  - type: MoleculeAssociation
-    evidence:
-    - term: ECO:0000304
-      reference: PMID:36354136
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2024-04-22'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2024-04-22'
-      provided_by:
-      - http://flybase.org
-    predicate: RO:0002233
-    molecule: gomodel:66187e4700001274/66187e4700001310
-  - type: MoleculeAssociation
-    evidence:
-    - term: ECO:0000304
-      reference: PMID:36354136
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2024-04-22'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2024-04-22'
-      provided_by:
-      - http://flybase.org
-    predicate: RO:0002233
-    molecule: gomodel:66187e4700001274/66187e4700001305
-  causal_associations:
-  - type: CausalAssociation
-    evidence:
-    - term: ECO:0000304
-      reference: PMID:36354136
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2024-04-22'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2024-04-22'
-      provided_by:
-      - http://flybase.org
-    predicate: RO:0002407
-    downstream_activity: gomodel:66187e4700001274/66187e4700001312
 - id: gomodel:66187e4700001274/66187e4700001283
   enabled_by:
     type: EnabledByGeneProductAssociation
@@ -171,6 +75,102 @@ activities:
       - http://flybase.org
     predicate: RO:0002630
     downstream_activity: gomodel:66187e4700001274/66187e4700001297
+- id: gomodel:66187e4700001274/66187e4700001297
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000304
+      reference: PMID:36354136
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2024-04-22'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2024-04-22'
+      provided_by:
+      - http://flybase.org
+    term: UniProtKB:O75534
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0003729
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:36354136
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2024-04-22'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2024-04-22'
+      provided_by:
+      - http://flybase.org
+    term: GO:0045727
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000304
+      reference: PMID:36354136
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2024-04-22'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2024-04-22'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0002233
+    molecule: gomodel:66187e4700001274/66187e4700001305
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000304
+      reference: PMID:36354136
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2024-04-22'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2024-04-22'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0002233
+    molecule: gomodel:66187e4700001274/66187e4700001310
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000304
+      reference: PMID:36354136
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2024-04-22'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2024-04-22'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0002407
+    downstream_activity: gomodel:66187e4700001274/66187e4700001312
 - id: gomodel:66187e4700001274/66187e4700001312
   enabled_by:
     type: EnabledByGeneProductAssociation
@@ -464,10 +464,10 @@ activities:
     predicate: RO:0002629
     downstream_activity: gomodel:66187e4700001274/66187e4700001288
 molecules:
-- id: gomodel:66187e4700001274/66187e4700001310
-  term: UniProtKB:P63000
 - id: gomodel:66187e4700001274/66187e4700001305
   term: UniProtKB:P08670
+- id: gomodel:66187e4700001274/66187e4700001310
+  term: UniProtKB:P63000
 - id: gomodel:66187e4700001274/66187e4700001278
   term: RNAcentral:URS000075C624_9606
 - id: gomodel:66187e4700001274/66187e4700001285

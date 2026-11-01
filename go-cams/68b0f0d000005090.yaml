@@ -2,7 +2,7 @@ id: gomodel:68b0f0d000005090
 title: mitochondrial cytochrome c oxidase assembly  (Dmel)
 taxon: NCBITaxon:7227
 status: production
-date_modified: '2025-09-16'
+date_modified: '2026-09-21'
 comments:
 - Respirasome assembly modelled as well - may split out later
 activities:
@@ -944,6 +944,71 @@ activities:
       - http://flybase.org
     predicate: RO:0012009
     downstream_activity: gomodel:68b0f0d000005090/68b0f0d000005176
+- id: gomodel:68b0f0d000005090/68b0f0d000005156
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-09-11'
+      provided_by:
+      - http://flybase.org
+    term: FB:FBgn0040751
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0003674
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - SGD:S000003795
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2025-09-14'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-09-14'
+      provided_by:
+      - http://flybase.org
+    term: GO:0005739
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - SGD:S000003795
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2025-09-14'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-09-14'
+      provided_by:
+      - http://flybase.org
+    term: GO:0033617
+  causal_associations:
+  - type: CausalAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-09-14'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0002304
+    downstream_activity: gomodel:68b0f0d000005090/68b0f0d000005102
 - id: gomodel:68b0f0d000005090/68b0f0d000005184
   enabled_by:
     type: EnabledByGeneProductAssociation
@@ -1070,71 +1135,6 @@ activities:
       - http://flybase.org
     predicate: RO:0012009
     downstream_activity: gomodel:68b0f0d000005090/68b0f0d000005344
-- id: gomodel:68b0f0d000005090/68b0f0d000005156
-  enabled_by:
-    type: EnabledByGeneProductAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-09-11'
-      provided_by:
-      - http://flybase.org
-    term: FB:FBgn0040751
-  molecular_function:
-    type: MolecularFunctionAssociation
-    term: GO:0003674
-  occurs_in:
-    type: CellularAnatomicalEntityAssociation
-    evidence:
-    - term: ECO:0000250
-      reference: GO_REF:0000024
-      with_objects:
-      - SGD:S000003795
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2025-09-14'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-09-14'
-      provided_by:
-      - http://flybase.org
-    term: GO:0005739
-  part_of:
-    type: BiologicalProcessAssociation
-    evidence:
-    - term: ECO:0000250
-      reference: GO_REF:0000024
-      with_objects:
-      - SGD:S000003795
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2025-09-14'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-09-14'
-      provided_by:
-      - http://flybase.org
-    term: GO:0033617
-  causal_associations:
-  - type: CausalAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-09-14'
-      provided_by:
-      - http://flybase.org
-    predicate: RO:0002304
-    downstream_activity: gomodel:68b0f0d000005090/68b0f0d000005102
 - id: gomodel:68b0f0d000005090/68b0f0d000005189
   enabled_by:
     type: EnabledByGeneProductAssociation
@@ -1598,11 +1598,21 @@ activities:
     predicate: RO:0002413
     downstream_activity: gomodel:68b0f0d000005090/68b0f0d000005102
   - type: CausalAssociation
-    evidence: []
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:Q14061
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2026-09-21'
+        provided_by:
+        - http://flybase.org
     provenances:
     - contributor:
       - https://orcid.org/0000-0003-3212-6364
-      date: '2025-09-11'
+      date: '2026-09-21'
       provided_by:
       - http://flybase.org
     predicate: RO:0002413
@@ -1617,7 +1627,7 @@ activities:
       date: '2025-09-14'
       provided_by:
       - http://flybase.org
-    term: CHEBI:33695
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0005375
@@ -2383,12 +2393,12 @@ molecules:
   term: FB:FBgn0013674
 - id: gomodel:68b0f0d000005090/68b0f0d000005139
   term: FB:FBgn0013675
+- id: gomodel:68b0f0d000005090/68b0f0d000005530
+  term: FB:FBgn0262467
 - id: gomodel:68b0f0d000005090/68b0f0d000005188
   term: FB:FBgn0013674
 - id: gomodel:68b0f0d000005090/68b0f0d000005121
   term: FB:FBgn0013674
-- id: gomodel:68b0f0d000005090/68b0f0d000005530
-  term: FB:FBgn0262467
 - id: gomodel:68b0f0d000005090/68b0f0d000005510
   term: FB:FBgn0013675
 - id: gomodel:68b0f0d000005090/68b0f0d000005106
@@ -2402,6 +2412,9 @@ molecules:
 - id: gomodel:68b0f0d000005090/68b0f0d000005339
   term: FB:FBgn0013674
 objects:
+- id: ECO:0000250
+  label: sequence similarity evidence used in manual assertion
+  type: gocam:Object
 - id: GO:0016531
   label: copper chaperone activity
   type: gocam:Object
@@ -2501,9 +2514,6 @@ objects:
 - id: FB:FBgn0260222
   label: CG42496 Dmel
   type: gocam:Object
-- id: ECO:0000250
-  label: sequence similarity evidence used in manual assertion
-  type: gocam:Object
 - id: GO:0070131
   label: positive regulation of mitochondrial translation
   type: gocam:Object
@@ -2549,8 +2559,8 @@ objects:
 - id: GO:0005375
   label: copper ion transmembrane transporter activity
   type: gocam:Object
-- id: CHEBI:33695
-  label: information biomacromolecule
+- id: PR:000000001
+  label: protein
   type: gocam:Object
 - id: GO:0035434
   label: copper ion transmembrane transport
@@ -2585,6 +2595,6 @@ objects:
 provenances:
 - contributor:
   - https://orcid.org/0000-0003-3212-6364
-  date: '2025-09-16'
+  date: '2026-09-21'
   provided_by:
   - http://flybase.org

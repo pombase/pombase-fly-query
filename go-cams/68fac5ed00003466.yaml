@@ -184,7 +184,7 @@ activities:
       date: '2026-03-02'
       provided_by:
       - http://flybase.org
-    term: CHEBI:36080
+    term: PR:000000001
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0017096
@@ -384,7 +384,7 @@ objects:
 - id: GO:0017096
   label: acetylserotonin O-methyltransferase activity
   type: gocam:Object
-- id: CHEBI:36080
+- id: PR:000000001
   label: protein
   type: gocam:Object
 provenances:
