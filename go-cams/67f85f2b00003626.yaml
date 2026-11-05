@@ -338,6 +338,67 @@ activities:
       - http://flybase.org
     predicate: RO:0002413
     downstream_activity: gomodel:67f85f2b00003626/67f85f2b00003627
+- id: gomodel:67f85f2b00003626/67f85f2b00003627
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000318
+      reference: GO_REF:0000033
+      with_objects:
+      - PANTHER:PTN001500717
+      - MGI:MGI:2137092
+      - PomBase:SPBC9B6.04c
+      - UniProtKB:P49411
+      - SGD:S000005713
+      - UniProtKB:O00178
+      - UniProtKB:P49410
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2025-04-25'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-04-25'
+      provided_by:
+      - http://flybase.org
+    term: FB:FBgn0024556
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0003746
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-04-23'
+      provided_by:
+      - http://flybase.org
+    term: GO:0005759
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-04-23'
+      provided_by:
+      - http://flybase.org
+    term: GO:0070125
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-04-23'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0002233
+    molecule: gomodel:67f85f2b00003626/67f85f2b00003631
 - id: gomodel:67f85f2b00003626/67f85f2b00003662
   enabled_by:
     type: EnabledByGeneProductAssociation
@@ -453,67 +514,6 @@ activities:
       - http://flybase.org
     predicate: RO:0002413
     downstream_activity: gomodel:67f85f2b00003626/67f85f2b00003627
-- id: gomodel:67f85f2b00003626/67f85f2b00003627
-  enabled_by:
-    type: EnabledByGeneProductAssociation
-    evidence:
-    - term: ECO:0000318
-      reference: GO_REF:0000033
-      with_objects:
-      - PANTHER:PTN001500717
-      - MGI:MGI:2137092
-      - PomBase:SPBC9B6.04c
-      - UniProtKB:P49411
-      - SGD:S000005713
-      - UniProtKB:O00178
-      - UniProtKB:P49410
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2025-04-25'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-04-25'
-      provided_by:
-      - http://flybase.org
-    term: FB:FBgn0024556
-  molecular_function:
-    type: MolecularFunctionAssociation
-    term: GO:0003746
-  occurs_in:
-    type: CellularAnatomicalEntityAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-04-23'
-      provided_by:
-      - http://flybase.org
-    term: GO:0005759
-  part_of:
-    type: BiologicalProcessAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-04-23'
-      provided_by:
-      - http://flybase.org
-    term: GO:0070125
-  molecular_associations:
-  - type: MoleculeAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-04-23'
-      provided_by:
-      - http://flybase.org
-    predicate: RO:0002233
-    molecule: gomodel:67f85f2b00003626/67f85f2b00003631
 - id: gomodel:67f85f2b00003626/67f85f2b00003638
   enabled_by:
     type: EnabledByGeneProductAssociation
@@ -1133,6 +1133,114 @@ activities:
       - http://flybase.org
     predicate: RO:0002413
     downstream_activity: gomodel:67f85f2b00003626/69ea894900004435
+- id: gomodel:67f85f2b00003626/67f85f2b00003647
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000318
+      reference: GO_REF:0000033
+      with_objects:
+      - PANTHER:PTN001097503
+      - SGD:S000000618
+      - UniProtKB:O96198
+      - SGD:S000001061
+      - UniProtKB:Q8I408
+      - UniProtKB:O43776
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2025-04-23'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-04-23'
+      provided_by:
+      - http://flybase.org
+    term: FB:FBgn0034177
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0004816
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-04-23'
+      provided_by:
+      - http://flybase.org
+    term: GO:0005759
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000318
+      reference: GO_REF:0000033
+      with_objects:
+      - PANTHER:PTN000502376
+      - SGD:S000000618
+      - UniProtKB:O96198
+      - UniProtKB:P0A8M0
+      - UniProtKB:O43776
+      - SGD:S000001061
+      - PomBase:SPBC1773.10c
+      - UniProtKB:Q8I408
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2025-04-23'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-04-23'
+      provided_by:
+      - http://flybase.org
+    term: GO:0043038
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-04-23'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0002233
+    molecule: gomodel:67f85f2b00003626/67f85f2b00003710
+  - type: MoleculeAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-04-23'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0002234
+    molecule: gomodel:67f85f2b00003626/67f85f2b00003764
+  - type: MoleculeAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-04-23'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0002233
+    molecule: gomodel:67f85f2b00003626/67f85f2b00003743
+  causal_associations:
+  - type: CausalAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2025-04-23'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0002413
+    downstream_activity: gomodel:67f85f2b00003626/67f85f2b00003627
 - id: gomodel:67f85f2b00003626/67f85f2b00003674
   enabled_by:
     type: EnabledByGeneProductAssociation
@@ -1233,114 +1341,6 @@ activities:
       - http://flybase.org
     predicate: RO:0002233
     molecule: gomodel:67f85f2b00003626/67f85f2b00003708
-  causal_associations:
-  - type: CausalAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-04-23'
-      provided_by:
-      - http://flybase.org
-    predicate: RO:0002413
-    downstream_activity: gomodel:67f85f2b00003626/67f85f2b00003627
-- id: gomodel:67f85f2b00003626/67f85f2b00003647
-  enabled_by:
-    type: EnabledByGeneProductAssociation
-    evidence:
-    - term: ECO:0000318
-      reference: GO_REF:0000033
-      with_objects:
-      - PANTHER:PTN001097503
-      - SGD:S000000618
-      - UniProtKB:O96198
-      - SGD:S000001061
-      - UniProtKB:Q8I408
-      - UniProtKB:O43776
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2025-04-23'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-04-23'
-      provided_by:
-      - http://flybase.org
-    term: FB:FBgn0034177
-  molecular_function:
-    type: MolecularFunctionAssociation
-    term: GO:0004816
-  occurs_in:
-    type: CellularAnatomicalEntityAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-04-23'
-      provided_by:
-      - http://flybase.org
-    term: GO:0005759
-  part_of:
-    type: BiologicalProcessAssociation
-    evidence:
-    - term: ECO:0000318
-      reference: GO_REF:0000033
-      with_objects:
-      - PANTHER:PTN000502376
-      - SGD:S000000618
-      - UniProtKB:O96198
-      - UniProtKB:P0A8M0
-      - UniProtKB:O43776
-      - SGD:S000001061
-      - PomBase:SPBC1773.10c
-      - UniProtKB:Q8I408
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2025-04-23'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-04-23'
-      provided_by:
-      - http://flybase.org
-    term: GO:0043038
-  molecular_associations:
-  - type: MoleculeAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-04-23'
-      provided_by:
-      - http://flybase.org
-    predicate: RO:0002233
-    molecule: gomodel:67f85f2b00003626/67f85f2b00003710
-  - type: MoleculeAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-04-23'
-      provided_by:
-      - http://flybase.org
-    predicate: RO:0002234
-    molecule: gomodel:67f85f2b00003626/67f85f2b00003764
-  - type: MoleculeAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2025-04-23'
-      provided_by:
-      - http://flybase.org
-    predicate: RO:0002233
-    molecule: gomodel:67f85f2b00003626/67f85f2b00003743
   causal_associations:
   - type: CausalAssociation
     evidence: []
@@ -2602,6 +2602,8 @@ molecules:
   term: FB:FBgn0013701
 - id: gomodel:67f85f2b00003626/67f85f2b00003764
   term: CHEBI:29265
+- id: gomodel:67f85f2b00003626/67f85f2b00003780
+  term: CHEBI:78521
 - id: gomodel:67f85f2b00003626/67f85f2b00003879
   term: CHEBI:33384
   located_in:
@@ -2622,8 +2624,6 @@ molecules:
       provided_by:
       - http://flybase.org
     term: GO:0005759
-- id: gomodel:67f85f2b00003626/67f85f2b00003780
-  term: CHEBI:78521
 - id: gomodel:67f85f2b00003626/67f85f2b00003766
   term: CHEBI:29152
 - id: gomodel:67f85f2b00003626/67f85f2b00003778
@@ -2760,10 +2760,10 @@ molecules:
   term: CHEBI:29155
 - id: gomodel:67f85f2b00003626/67f85f2b00003768
   term: CHEBI:29154
-- id: gomodel:67f85f2b00003626/67f85f2b00003714
-  term: FB:FBgn0013707
 - id: gomodel:67f85f2b00003626/67f85f2b00003767
   term: CHEBI:16624
+- id: gomodel:67f85f2b00003626/67f85f2b00003714
+  term: FB:FBgn0013707
 - id: gomodel:67f85f2b00003626/67f85f2b00003725
   term: FB:FBgn0013699
 - id: gomodel:67f85f2b00003626/67f85f2b00003708

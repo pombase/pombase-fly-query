@@ -2316,10 +2316,10 @@ molecules:
   term: FB:FBgn0013705
 - id: gomodel:685de18700000757/685de18700003831
   term: FB:FBgn0013701
-- id: gomodel:685de18700000757/685de18700000820
-  term: FB:FBgn0013696
 - id: gomodel:685de18700000757/685de18700003833
   term: FB:FBgn0013697
+- id: gomodel:685de18700000757/685de18700000820
+  term: FB:FBgn0013696
 - id: gomodel:685de18700000757/685de18700000837
   term: FB:FBgn0013707
 - id: gomodel:685de18700000757/685de18700000885
@@ -2414,10 +2414,10 @@ molecules:
       provided_by:
       - http://flybase.org
     term: GO:0005759
-- id: gomodel:685de18700000757/685de18700003784
-  term: FB:FBgn0013706
 - id: gomodel:685de18700000757/685de18700003782
   term: FB:FBgn0013709
+- id: gomodel:685de18700000757/685de18700003784
+  term: FB:FBgn0013706
 - id: gomodel:685de18700000757/685de18700000869
   term: CHEBI:60039
   located_in:

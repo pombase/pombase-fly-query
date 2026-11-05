@@ -100,7 +100,7 @@ activities:
         date: '2025-02-19'
         provided_by:
         - http://flybase.org
-      term: FB:FBgn0035046
+      term: FB:FBgn0030605
     - type: ProteinComplexHasPartAssociation
       evidence:
       - term: ECO:0000303
@@ -117,7 +117,7 @@ activities:
         date: '2025-02-19'
         provided_by:
         - http://flybase.org
-      term: FB:FBgn0030605
+      term: FB:FBgn0035046
     - type: ProteinComplexHasPartAssociation
       evidence:
       - term: ECO:0000303
@@ -474,7 +474,7 @@ activities:
         date: '2025-02-19'
         provided_by:
         - http://flybase.org
-      term: FB:FBgn0013684
+      term: FB:FBgn0040705
     - type: ProteinComplexHasPartAssociation
       evidence:
       - term: ECO:0000303
@@ -491,7 +491,7 @@ activities:
         date: '2025-02-19'
         provided_by:
         - http://flybase.org
-      term: FB:FBgn0040705
+      term: FB:FBgn0013684
     - type: ProteinComplexHasPartAssociation
       evidence:
       - term: ECO:0000303
@@ -2561,10 +2561,10 @@ molecules:
   term: FB:FBgn0284248
 - id: gomodel:67086be200000314/67c10cc400000654
   term: CHEBI:456216
-- id: gomodel:67086be200000314/67c10cc400004786
-  term: CHEBI:57540
 - id: gomodel:67086be200000314/67c10cc400004875
   term: FB:FBgn0284248
+- id: gomodel:67086be200000314/67c10cc400004786
+  term: CHEBI:57540
 - id: gomodel:67086be200000314/67c10cc400004782
   term: CHEBI:17976
 - id: gomodel:67086be200000314/67c10cc400004872

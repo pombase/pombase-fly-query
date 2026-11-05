@@ -572,8 +572,8 @@ activities:
       date: '2026-10-05'
       provided_by:
       - http://flybase.org
-    predicate: RO:0002234
-    molecule: gomodel:6918f23700000247/6918f23700000682
+    predicate: RO:0002233
+    molecule: gomodel:6918f23700000247/6918f23700000681
   - type: MoleculeAssociation
     evidence:
     - term: ECO:0000250
@@ -592,8 +592,8 @@ activities:
       date: '2026-10-05'
       provided_by:
       - http://flybase.org
-    predicate: RO:0002233
-    molecule: gomodel:6918f23700000247/6918f23700000681
+    predicate: RO:0002234
+    molecule: gomodel:6918f23700000247/6918f23700000682
 molecules:
 - id: gomodel:6918f23700000247/6918f23700000683
   term: CHEBI:18034
@@ -605,10 +605,10 @@ molecules:
   term: CHEBI:13705
 - id: gomodel:6918f23700000247/6918f23700000260
   term: CHEBI:58315
-- id: gomodel:6918f23700000247/6918f23700000682
-  term: CHEBI:17105
 - id: gomodel:6918f23700000247/6918f23700000681
   term: CHEBI:16169
+- id: gomodel:6918f23700000247/6918f23700000682
+  term: CHEBI:17105
 objects:
 - id: ECO:0000314
   label: direct assay evidence used in manual assertion

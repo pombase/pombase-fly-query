@@ -1274,8 +1274,6 @@ molecules:
   term: FB:FBgn0013692
 - id: gomodel:685de18700000512/685de18700000752
   term: SO:0000253
-- id: gomodel:685de18700000512/685de18700000629
-  term: CHEBI:29157
 - id: gomodel:685de18700000512/685de18700000653
   term: CHEBI:58359
   located_in:
@@ -1288,6 +1286,8 @@ molecules:
       provided_by:
       - http://flybase.org
     term: GO:0005759
+- id: gomodel:685de18700000512/685de18700000629
+  term: CHEBI:29157
 - id: gomodel:685de18700000512/685de18700001024
   term: FB:FBgn0013692
 - id: gomodel:685de18700000512/685de18700000603
