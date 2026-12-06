@@ -32,6 +32,7 @@ CURRENT_BUILD_DIR=$BUILDS_DIR/$DB
 
 LOAD_CONFIG=$GIT_DIR/load-chado.yaml
 MAIN_CONFIG=$GIT_DIR/site_config.json
+BUILD_CONFIG=$GIT_DIR/build_config.json
 
 LOG_DIR=$BASE/logs
 log_file=log.`date +'%Y-%m-%d-%H-%M-%S'`
@@ -1103,6 +1104,7 @@ mkdir -p $CURRENT_BUILD_DIR/pombe-embl/supporting_files
 
 echo creating files for the website:
 $POMCUR/bin/pombase-chado-json -c $MAIN_CONFIG \
+   --build-config-file $BUILD_CONFIG \
    --doc-config-file $BASE/pombase-website/src/app/config/doc-config.json \
    -p "postgres://$USER:$PASSWORD@localhost/$DB" \
    -i $GIT_DIR/domain_results.json \
