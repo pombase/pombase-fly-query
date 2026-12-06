@@ -1066,18 +1066,6 @@ molecules:
       provided_by:
       - http://flybase.org
     term: GO:0005829
-- id: gomodel:68b0f0d000004975/68b0f0d000005005
-  term: CHEBI:57595
-  located_in:
-    type: CellularAnatomicalEntityAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0002-3358-4423
-      date: '2025-09-11'
-      provided_by:
-      - http://flybase.org
-    term: GO:0005576
 - id: gomodel:68b0f0d000004975/68b0f0d000005023
   term: CHEBI:58432
   located_in:
@@ -1090,6 +1078,18 @@ molecules:
       provided_by:
       - http://flybase.org
     term: GO:0034592
+- id: gomodel:68b0f0d000004975/68b0f0d000005005
+  term: CHEBI:57595
+  located_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0002-3358-4423
+      date: '2025-09-11'
+      provided_by:
+      - http://flybase.org
+    term: GO:0005576
 - id: gomodel:68b0f0d000004975/68b0f0d000005060
   term: CHEBI:58432
   located_in:

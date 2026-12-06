@@ -588,7 +588,7 @@ objects:
   label: Galm1 Dmel
   type: gocam:Object
 - id: GO:0033499
-  label: beta-D-galactose catabolic process via UDP-galactose, Leloir pathway
+  label: D-galactose catabolic process, Leloir pathway
   type: gocam:Object
 - id: GO:0005829
   label: cytosol

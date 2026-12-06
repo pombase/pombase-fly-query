@@ -2,7 +2,7 @@ id: gomodel:6918f23700000689
 title: mitochondrial respiratory chain complex I assembly (Dmel)
 taxon: NCBITaxon:7227
 status: production
-date_modified: '2026-09-09'
+date_modified: '2026-11-27'
 comments:
 - 'CG15653 chosen as COA1 ortholog in model as CG31913 has more restricted expression.
 
@@ -166,15 +166,23 @@ activities:
     term: GO:0032981
   causal_associations:
   - type: CausalAssociation
-    evidence: []
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:34386730
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2026-11-27'
+        provided_by:
+        - http://flybase.org
     provenances:
     - contributor:
       - https://orcid.org/0000-0003-3212-6364
-      date: '2025-11-20'
+      date: '2026-11-27'
       provided_by:
       - http://flybase.org
     predicate: RO:0012009
-    downstream_activity: gomodel:6918f23700000689/6918f23700000977
+    downstream_activity: gomodel:6918f23700000689/6918f23700000981
 - id: gomodel:6918f23700000689/6918f23700000977
   enabled_by:
     type: EnabledByGeneProductAssociation
@@ -1419,15 +1427,41 @@ activities:
     term: GO:0032981
   causal_associations:
   - type: CausalAssociation
-    evidence: []
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:34386730
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2026-11-27'
+        provided_by:
+        - http://flybase.org
     provenances:
     - contributor:
       - https://orcid.org/0000-0003-3212-6364
-      date: '2025-11-20'
+      date: '2026-11-27'
       provided_by:
       - http://flybase.org
     predicate: RO:0012009
-    downstream_activity: gomodel:6918f23700000689/6918f23700001033
+    downstream_activity: gomodel:6918f23700000689/6918f23700000971
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000315
+      reference: PMID:34386730
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2026-11-27'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2026-11-27'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0012009
+    downstream_activity: gomodel:6918f23700000689/6918f23700000977
 - id: gomodel:6918f23700000689/6a90b87300000542
   enabled_by:
     type: EnabledByGeneProductAssociation
@@ -1880,6 +1914,9 @@ objects:
 - id: GO:0005739
   label: mitochondrion
   type: gocam:Object
+- id: ECO:0000315
+  label: mutant phenotype evidence used in manual assertion
+  type: gocam:Object
 - id: GO:0030674
   label: protein-macromolecule adaptor activity
   type: gocam:Object
@@ -1909,9 +1946,6 @@ objects:
   type: gocam:Object
 - id: ECO:0000307
   label: no evidence data found used in manual assertion
-  type: gocam:Object
-- id: ECO:0000315
-  label: mutant phenotype evidence used in manual assertion
   type: gocam:Object
 - id: FB:FBgn0033808
   label: Tmem186 Dmel
@@ -1997,6 +2031,6 @@ objects:
 provenances:
 - contributor:
   - https://orcid.org/0000-0003-3212-6364
-  date: '2026-09-09'
+  date: '2026-11-27'
   provided_by:
   - http://flybase.org

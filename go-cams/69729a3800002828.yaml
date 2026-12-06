@@ -2190,6 +2190,109 @@ activities:
       - http://flybase.org
     predicate: RO:0012009
     downstream_activity: gomodel:69729a3800002828/69729a3800002829
+- id: gomodel:69729a3800002828/69729a3800002836
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - UniProtKB:Q15388
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2026-08-18'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2026-08-18'
+      provided_by:
+      - http://flybase.org
+    term: FB:FBgn0036928
+    part_of:
+    - type: PartOfProteinComplexAssociation
+      evidence:
+      - term: ECO:0000314
+        reference: PMID:36517509
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0003-3212-6364
+          date: '2026-01-28'
+          provided_by:
+          - http://flybase.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2026-01-28'
+        provided_by:
+        - http://flybase.org
+      term: GO:0140596
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0140436
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:36517509
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2026-01-28'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2026-01-28'
+      provided_by:
+      - http://flybase.org
+    term: GO:0005741
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000305
+      reference: PMID:36517509
+      with_objects:
+      - GO:0005742
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2026-01-28'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2026-01-28'
+      provided_by:
+      - http://flybase.org
+    term: GO:0030150
+  causal_associations:
+  - type: CausalAssociation
+    evidence:
+    - term: ECO:0000318
+      reference: GO_REF:0000033
+      with_objects:
+      - PANTHER:PTN000277108
+      - SGD:S000003314
+      - RGD:708467
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-3212-6364
+        date: '2026-01-28'
+        provided_by:
+        - http://flybase.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-3212-6364
+      date: '2026-01-28'
+      provided_by:
+      - http://flybase.org
+    predicate: RO:0002413
+    downstream_activity: gomodel:69729a3800002828/69729a3800002850
 - id: gomodel:69729a3800002828/69729a3800002850
   enabled_by:
     type: EnabledByGeneProductAssociation
@@ -2311,109 +2414,6 @@ activities:
       - http://flybase.org
     predicate: RO:0002413
     downstream_activity: gomodel:69729a3800002828/69729a3800007407
-- id: gomodel:69729a3800002828/69729a3800002836
-  enabled_by:
-    type: EnabledByGeneProductAssociation
-    evidence:
-    - term: ECO:0000250
-      reference: GO_REF:0000024
-      with_objects:
-      - UniProtKB:Q15388
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2026-08-18'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2026-08-18'
-      provided_by:
-      - http://flybase.org
-    term: FB:FBgn0036928
-    part_of:
-    - type: PartOfProteinComplexAssociation
-      evidence:
-      - term: ECO:0000314
-        reference: PMID:36517509
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-3212-6364
-          date: '2026-01-28'
-          provided_by:
-          - http://flybase.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2026-01-28'
-        provided_by:
-        - http://flybase.org
-      term: GO:0140596
-  molecular_function:
-    type: MolecularFunctionAssociation
-    term: GO:0140436
-  occurs_in:
-    type: CellularAnatomicalEntityAssociation
-    evidence:
-    - term: ECO:0000314
-      reference: PMID:36517509
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2026-01-28'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2026-01-28'
-      provided_by:
-      - http://flybase.org
-    term: GO:0005741
-  part_of:
-    type: BiologicalProcessAssociation
-    evidence:
-    - term: ECO:0000305
-      reference: PMID:36517509
-      with_objects:
-      - GO:0005742
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2026-01-28'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2026-01-28'
-      provided_by:
-      - http://flybase.org
-    term: GO:0030150
-  causal_associations:
-  - type: CausalAssociation
-    evidence:
-    - term: ECO:0000318
-      reference: GO_REF:0000033
-      with_objects:
-      - PANTHER:PTN000277108
-      - SGD:S000003314
-      - RGD:708467
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-3212-6364
-        date: '2026-01-28'
-        provided_by:
-        - http://flybase.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-3212-6364
-      date: '2026-01-28'
-      provided_by:
-      - http://flybase.org
-    predicate: RO:0002413
-    downstream_activity: gomodel:69729a3800002828/69729a3800002850
 molecules:
 - id: gomodel:69729a3800002828/69d8496c00005188
   term: FB:FBgn0001220

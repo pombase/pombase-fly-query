@@ -253,7 +253,7 @@ objects:
   label: cell surface receptor signaling pathway via JAK-STAT
   type: gocam:Object
 - id: GO:0046427
-  label: positive regulation of receptor signaling pathway via JAK-STAT
+  label: positive regulation of cell surface receptor signaling pathway via JAK-STAT
   type: gocam:Object
 - id: GO:0005737
   label: cytoplasm

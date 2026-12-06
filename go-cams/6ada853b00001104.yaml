@@ -220,8 +220,8 @@ activities:
       date: '2026-10-28'
       provided_by:
       - http://flybase.org
-    predicate: RO:0002233
-    molecule: gomodel:6ada853b00001104/6ada853b00001122
+    predicate: RO:0002234
+    molecule: gomodel:6ada853b00001104/6ada853b00001112
   - type: MoleculeAssociation
     evidence:
     - term: ECO:0000250
@@ -240,15 +240,15 @@ activities:
       date: '2026-10-28'
       provided_by:
       - http://flybase.org
-    predicate: RO:0002234
-    molecule: gomodel:6ada853b00001104/6ada853b00001112
+    predicate: RO:0002233
+    molecule: gomodel:6ada853b00001104/6ada853b00001122
 molecules:
 - id: gomodel:6ada853b00001104/6ada853b00001123
   term: CHEBI:33384
-- id: gomodel:6ada853b00001104/6ada853b00001122
-  term: CHEBI:57643
 - id: gomodel:6ada853b00001104/6ada853b00001112
   term: CHEBI:57262
+- id: gomodel:6ada853b00001104/6ada853b00001122
+  term: CHEBI:57643
 - id: gomodel:6ada853b00001104/6ada853b00001114
   term: CHEBI:33384
 - id: gomodel:6ada853b00001104/6ada853b00001113
