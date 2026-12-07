@@ -166,6 +166,7 @@
   "jbrowse2_default_track_ids": [],
   "search_box_cv_names": ["fission_yeast_phenotype", "mondo"],
   "go_cv_names": ["molecular_function", "biological_process", "cellular_component"],
+  "top_level_complex_termid": "GO:0032991",
   "search_box_config": {
     "suffixes_to_trim": ["\\\\.1", "\\\\.1:pep"],
     "ortholog_organisms_to_always_show": []
