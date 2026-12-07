@@ -15,6 +15,7 @@
   "footer": {
     "funders": "<a href='https://wellcome.org/'>Wellcome Trust</a>",
     "is_elixir_node": false,
+    "show_elixir_and_gbc_message": false,
     "logos": [
       {
         "url": "https://wellcome.ac.uk/",
@@ -70,7 +71,9 @@
   "pdbe_entry_url": "https://www.ebi.ac.uk/pdbe-srv/view/entry",
   "pdbe_image_url": "https://www.ebi.ac.uk/pdbe/static/entry/<<PDB_ID>>_deposited_chain_front_image-200x200.png",
   "rcsb_pdb_entry_url": "https://www.rcsb.org/structure",
+  "seq_and_features_download_url": "",
   "canto_url": "https://curation.pombase.org/fly-query",
+  "canto_documentation_url": "https://pombase.github.io/canto_tutorial/",
   "canto_data_config": {
     "browser_track_triage_types": [
       "Browser datasets, to host",
@@ -154,8 +157,13 @@
       "download_link": true
     }
   ],
+  "gene_page_extra_links": {},
+  "feature_location_warnings": [
+  ],
   "missing_browser_images": [
   ],
+  "jbrowse2_assembly_name": "",
+  "jbrowse2_default_track_ids": [],
   "search_box_cv_names": ["fission_yeast_phenotype", "mondo"],
   "go_cv_names": ["molecular_function", "biological_process", "cellular_component"],
   "search_box_config": {
