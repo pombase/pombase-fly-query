@@ -51,9 +51,33 @@
     "interactions": []
   },
   "example_pages": {
-    "gene": "FBgn0004106",
-    "term": "GO:0006338",
-    "reference": "PMID:16618800"
+    "gene": {
+      "title": "Cdk1 / FBgn0004106",
+      "id": "FBgn0004106"
+    },
+    "term": {
+      "title": "chromatin remodeling",
+      "id": "GO:0006338"
+    },
+    "reference": {
+      "title": "A Polycomb group protein complex with sequence-specific DNA-binding and selective methyl-lysine-binding activities.",
+      "id": "PMID:16618800"
+    },
+    "gocam": {
+      "title": "Mitochondrial TOM-TIM22 inner membrane carrier pathway (D.mel)",
+      "id": "6994852c00000205"
+    }
+  },
+  "search_box_examples": "Cdk1, FBgn0004106, chromatin remodeling, GO:0006338",
+  "community_mailing_list": {
+    "url": "",
+    "icon": "",
+    "title": ""
+  },
+  "phenotype_id_prefixes": [
+    "FBbt"
+  ],
+  "term_display_names": {
   },
   "social_media": {
     "github": "fly-query"
@@ -3265,6 +3289,9 @@
   },
   "apicuron": {
     "resource_id": "fly-query"
-  }
-
+  },
+  "interaction_config": {
+  },
+  "front_box_content": [
+  ]
 }
