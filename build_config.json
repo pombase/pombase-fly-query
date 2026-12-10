@@ -1,4 +1,7 @@
 {
+  "export": {
+    "gaf_export_by_source_file": []
+  },
   "gene_specific_external_refs": {
   }
 }
